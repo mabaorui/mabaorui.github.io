@@ -76,6 +76,17 @@
     span.highlight {
         background-color: #ffffd0;
     }
+    .paper-thumbnail {
+      display: block;
+      width: 225px;
+      height: auto;
+      max-height: 165px;
+      object-fit: contain;
+    }
+    .paper-award {
+      color: #b00000;
+      font-weight: 500;
+    }
   </style>
   <title>Baorui Ma - Homepage</title>
   <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
@@ -120,6 +131,19 @@
       </table>
 
       <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+        <tr>
+          <td>
+            <heading>Honors and Awards</heading>
+            <ul>
+                <li><a href="https://2026.acmmm.org/site/awards.html"><strong>Best Paper Award, ACM Multimedia 2026</strong></a> for <a href="#mq-depth">MQ-Depth</a> (project leader).</li>
+                <li>Outstanding Graduate of Tsinghua University, Beijing (北京市优秀毕业生), 2023.</li>
+                <li>Doctoral National Scholarship, Tsinghua University (博士国家奖学金) (2 graduates per year in School of Software), 2022.</li>
+            </ul>
+          </td>
+        </tr>
+      </table>
+
+      <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
           <td width="100%" valign="middle">
             <heading>Research</heading>
             <p>(*: Equal Contribution, #: corresponding author)</p>
@@ -129,6 +153,136 @@
 
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20" >
           
+
+          <tr id="mq-depth">
+            <td width="25%" valign="middle">
+              <a href="https://doi.org/10.1145/3767308.3834963"><img class="paper-thumbnail" src="image/mq-depth.jpg" width="600" height="107" alt="Official ACM Multimedia 2026 conference logo" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1145/3767308.3834963"><papertitle>MQ-Depth: Generative Monocular Metric Depth Estimation with Meta-Queries</papertitle></a><br>
+              Haotian Ling, <strong>Baorui Ma</strong>, Zequn Chen, Donglin Di, Lei Fan, Xun Yang<br>
+              <em>ACM International Conference on Multimedia (<strong>ACM MM</strong>), 2026 (<strong><span class="paper-award">Oral, Best Paper Award</span></strong>)</em><br>
+              <a href="https://doi.org/10.1145/3767308.3834963">Paper</a> | <a href="https://2026.acmmm.org/site/awards.html">Award</a>
+              <p align="justify" style="font-size:13px">MQ-Depth uses learned queries to recover scene scale from a multimodal language model, then uses a diffusion transformer to refine depth around object boundaries.</p>
+            </td>
+          </tr>
+
+          <tr id="sax">
+            <td width="25%" valign="middle">
+              <a href="https://openreview.net/forum?id=prR73XRZtV"><img class="paper-thumbnail" src="image/sax.jpg" width="720" height="239" alt="SAX architecture showing separate appearance and action attention and the alignment of actions to video frames." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://openreview.net/forum?id=prR73XRZtV"><papertitle>SAX: Advancing Video Diffusion Models for Sequential Action Execution</papertitle></a><br>
+              Haoyu Wang, <strong>Baorui Ma</strong>, Donglin Di, Shiliang Zhang<br>
+              <em>Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</em><br>
+              <a href="https://neurips.cc/virtual/2026/poster/149472">conference page</a> | <a href="https://openreview.net/forum?id=prR73XRZtV">Paper</a> | <a href="https://neurips.cc/media/neurips-2026/Slides/149472_R5mZazA.pdf">slides</a>
+              <p align="justify" style="font-size:13px">SAX separates descriptions of appearance from instructions about motion and learns when each action should occur, helping video diffusion models follow a sequence of actions in one shot.</p>
+            </td>
+          </tr>
+
+          <tr id="hrope">
+            <td width="25%" valign="middle">
+              <a href="https://gaohchen.github.io/HRoPE/"><img class="paper-thumbnail" src="image/hrope.jpg" width="600" height="197" alt="Comparison of camera-, point- and plane-based positional encodings for multi-view images" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://gaohchen.github.io/HRoPE/"><papertitle>HRoPE: Homography Relative Positional Encoding</papertitle></a><br>
+              <a href="https://gaohchen.github.io/">Huachen Gao*</a>, Yang Yang*, Xiaoqian Liang, Xingyu Chen, Youjia Zhang, Qi Zhang, <strong>Baorui Ma</strong>, <a href="https://apchenstu.github.io/">Anpei Chen#</a>, Wei Yang#<br>
+              <em>arXiv, 2026</em><br>
+              <a href="https://gaohchen.github.io/HRoPE/">Project page</a> | <a href="https://arxiv.org/abs/2610.28284">arXiv</a> | <a href="https://github.com/Inception3D/HRoPE">Code</a>
+              <p align="justify" style="font-size:13px">HRoPE models each image patch as a slanted 3D plane and uses plane-induced homographies to align features across views in a transformer.</p>
+            </td>
+          </tr>
+
+          <tr id="metricanything">
+            <td width="25%" valign="middle">
+              <a href="https://metric-anything.github.io/metric-anything-io/"><img class="paper-thumbnail" src="image/metricanything.jpg" width="600" height="237" alt="MetricAnything pipeline from three sources of depth data to sparse-prompt pretraining and downstream tasks" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://metric-anything.github.io/metric-anything-io/"><papertitle>MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources</papertitle></a><br>
+              Jiahui Yang*, Donglin Di, Xuancheng Zhang, Lei Fan, Jianxun Cui, Hao Li, <strong>Baorui Ma*#</strong><br>
+              <em>European Conference on Computer Vision (<strong>ECCV</strong>), 2026</em><br>
+              <a href="https://metric-anything.github.io/metric-anything-io/">Project page</a> | <a href="https://doi.org/10.1007/978-3-032-37016-7_16">Paper</a> | <a href="https://arxiv.org/abs/2601.22054">arXiv</a> | <a href="https://github.com/metric-anything/metric-anything">Code</a>
+              <p align="justify" style="font-size:13px">MetricAnything learns metric depth from about 20 million image–depth pairs by using sparse depth prompts to train across cameras and sensors.</p>
+            </td>
+          </tr>
+
+          <tr id="diversead">
+            <td width="25%" valign="middle">
+              <a href="https://doi.org/10.1007/978-3-032-36846-1_19"><img class="paper-thumbnail" src="image/diversead.jpg" width="600" height="359" alt="Overview of the DiverseAD driving dataset with weather, roads, maneuvers and sensor annotations" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1007/978-3-032-36846-1_19"><papertitle>DiverseAD: A Large-Scale Driving Dataset with Diverse Atmospheric Conditions</papertitle></a><br>
+              Haoyu Wang, <strong>Baorui Ma</strong>, Donglin Di, Suhang Xuan, Hao Li, Shiliang Zhang#<br>
+              <em>European Conference on Computer Vision (<strong>ECCV</strong>), 2026</em><br>
+              <a href="https://doi.org/10.1007/978-3-032-36846-1_19">Paper</a> | <a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6838.pdf">PDF</a>
+              <p align="justify" style="font-size:13px">DiverseAD contains 150,000 driving scenes across varied weather and road conditions. We use driving intent and scene structure to train a planner that generalizes across weather conditions.</p>
+            </td>
+          </tr>
+
+          <tr id="mojito">
+            <td width="25%" valign="middle">
+              <a href="https://doi.org/10.1007/978-3-032-37461-5_34"><img class="paper-thumbnail" src="image/mojito.jpg" width="720" height="567" alt="MOJITO&#x27;s camera, LiDAR and action branches compared with a two-stage driving planner." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1007/978-3-032-37461-5_34"><papertitle>MOJITO: Modal Joint Learning for Unified End-to-End Autonomous Driving</papertitle></a><br>
+              Zhijing Cheng*, Xuancheng Zhang*, Donglin Di, Lei Fan, <strong>Baorui Ma</strong>, Hao Li, Xun Yang#<br>
+              <em>European Conference on Computer Vision (<strong>ECCV</strong>), 2026</em><br>
+              <a href="https://doi.org/10.1007/978-3-032-37461-5_34">Paper</a> | <a href="https://arxiv.org/abs/2607.23511">arXiv</a> | <a href="https://github.com/mumucc01/MOJITO">Code</a> | <a href="https://huggingface.co/mumucc1/MOJITO">Models</a>
+              <p align="justify" style="font-size:13px">MOJITO uses joint attention across camera images, LiDAR and candidate actions so that a driving planner can use fine-grained sensor information to predict trajectories.</p>
+            </td>
+          </tr>
+
+          <tr id="udfstudio">
+            <td width="25%" valign="middle">
+              <a href="https://weiqi-zhang.github.io/UDiFF/"><img class="paper-thumbnail" src="image/udfstudio.jpg" width="720" height="363" alt="Examples of 3D shapes from UDFStudio." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://weiqi-zhang.github.io/UDiFF/"><papertitle>UDFStudio: A Unified Framework of Datasets, Benchmarks and Generative Models for Unsigned Distance Functions</papertitle></a><br>
+              <a href="https://junshengzhou.github.io/">Junsheng Zhou*</a>, <a href="https://weiqi-zhang.github.io/">Weiqi Zhang*</a>, <strong>Baorui Ma</strong>, Kanle Shi, <a href="https://yushen-liu.github.io/">Yu-Shen Liu#</a>, <a href="https://h312h.github.io/">Zhizhong Han</a><br>
+              <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>), 2026</em><br>
+              <a href="https://ieeexplore.ieee.org/document/11417276">IEEE Xplore</a> | <a href="https://weiqi-zhang.github.io/UDiFF/">Project page</a> | <a href="https://github.com/weiqi-zhang/UDiFF">Code</a>
+              <p align="justify" style="font-size:13px">UDFStudio brings together datasets, evaluation benchmarks and generative models for learning 3D shapes, including open surfaces, from unsigned distance fields.</p>
+            </td>
+          </tr>
+
+          <tr id="cow">
+            <td width="25%" valign="middle">
+              <a href="https://fx-hit.github.io/cowvla-io/"><img class="paper-thumbnail" src="image/cow.jpg" width="720" height="279" alt="CoWVLA&#x27;s three-stage training procedure for robot manipulation." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://fx-hit.github.io/cowvla-io/"><papertitle>Chain of World: World Model Thinking in Latent Motion</papertitle></a><br>
+              Fuxiang Yang, Donglin Di, <a href="https://julie-tang00.github.io/">Lulu Tang</a>, Xuancheng Zhang, Lei Fan, Hao Li, Wei Chen, Tonghua Su#, <strong>Baorui Ma#</strong><br>
+              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>), 2026</em><br>
+              <a href="https://fx-hit.github.io/cowvla-io/">Project page</a> | <a href="https://arxiv.org/abs/2603.03195">arXiv</a> | <a href="https://github.com/fx-hit/CoWVLA">Code</a>
+              <p align="justify" style="font-size:13px">CoWVLA learns to predict how a scene will move from a language instruction and an initial image, then uses that prediction to choose a sequence of robot actions.</p>
+            </td>
+          </tr>
+
+          <tr id="see4d">
+            <td width="25%" valign="middle">
+              <a href="https://see-4d.github.io/"><img class="paper-thumbnail" src="image/see4d.jpg" width="720" height="342" alt="Dynamic scenes generated from video by SEE4D." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://see-4d.github.io/"><papertitle>SEE4D: Pose-Free 4D Generation via Auto-Regressive Video Inpainting</papertitle></a><br>
+              Dongyue Lu*, Ao Liang*, Tianxin Huang, Xiao Fu, Yuyang Zhao, <strong>Baorui Ma</strong>, Liang Pan, Wei Yin, Lingdong Kong, Wei Tsang Ooi, Ziwei Liu<br>
+              <em>Computer Graphics Forum (<strong>Eurographics</strong>), 2026</em><br>
+              <a href="https://see-4d.github.io/">Project page</a> | <a href="https://diglib.eg.org/items/bd5613a1-d277-410c-8a94-42704975546e">Paper</a> | <a href="https://arxiv.org/abs/2510.26796">arXiv</a>
+              <p align="justify" style="font-size:13px">SEE4D takes a video with unknown camera poses and renders the moving scene from new viewpoints by warping frames with estimated depth and filling in missing regions.</p>
+            </td>
+          </tr>
+
+          <tr id="tigaussian">
+            <td width="25%" valign="middle">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/0234a34d7c581d82dd94dfa6517841de-Abstract-Conference.html"><img class="paper-thumbnail" src="image/tigaussian.jpg" width="720" height="201" alt="Text-to-3D and image-to-3D retrieval examples from TIGaussian." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/0234a34d7c581d82dd94dfa6517841de-Abstract-Conference.html"><papertitle>TIGaussian: Disentangle Gaussians for Spatial-Awared Text-Image-3D Alignment</papertitle></a><br>
+              Jiarun Liu*, Qifeng Chen*, Yiru Zhao, Minghua Liu, <strong>Baorui Ma</strong>, Sheng Yang#<br>
+              <em>International Conference on Learning Representations (<strong>ICLR</strong>), 2026</em><br>
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/0234a34d7c581d82dd94dfa6517841de-Abstract-Conference.html">Paper</a> | <a href="https://arxiv.org/abs/2601.19247">arXiv</a> | <a href="https://github.com/RUiN-jiarun/TIGaussian">Repository</a>
+              <p align="justify" style="font-size:13px">TIGaussian encodes the properties of 3D Gaussians separately and aligns them with text and images for tasks such as object retrieval and zero-shot classification.</p>
+            </td>
+          </tr>
 
           <tr onmouseout="See3D_stop()" onmouseover="See3D_start()">
             <td width="25%">
@@ -217,6 +371,84 @@
               <p align="justify", style="font-size:13px">
                 We present NeRFPrior, which adopts a neural radiance field as a prior to learn signed distance fields using volume rendering for indoor scene surface reconstruction. 
               </p>
+            </td>
+          </tr>
+
+          <tr id="tv-3dg">
+            <td width="25%" valign="middle">
+              <a href="https://doi.org/10.1109/TPAMI.2025.3587105"><img class="paper-thumbnail" src="image/tv-3dg.jpg" width="640" height="378" alt="Four text prompts paired with the same reference image produce distinct 3D portraits shown from multiple angles." loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1109/TPAMI.2025.3587105"><papertitle>TV-3DG: Mastering Text-to-3D Customized Generation with Visual Prompt</papertitle></a><br>
+              Jiahui Yang, Donglin Di, <strong>Baorui Ma</strong>, Jianxun Cui#, Xun Yang#, Yongjia Ma, Wenzhang Sun, Wei Chen, Zhou Xue, Meng Wang, Yebin Liu<br>
+              <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>), 2025</em><br>
+              <a href="https://doi.org/10.1109/TPAMI.2025.3587105">IEEE Xplore</a> | <a href="https://arxiv.org/abs/2410.21299">arXiv</a>
+              <p align="justify" style="font-size:13px">TV-3DG generates a 3D object from a text description and a reference image, combining the subject described in the prompt with the visual style of the reference.</p>
+            </td>
+          </tr>
+
+          <tr id="polarbevu">
+            <td width="25%" valign="middle">
+              
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1109/TCSVT.2025.3546767"><papertitle>PolarBEVU: Multi-Camera 3D Object Detection in Polar Bird’s-Eye View via Unprojection</papertitle></a><br>
+              Minghui Hou, Chuanhao Lyu, Gang Wang, <strong>Baorui Ma</strong>, Rongtao Xu, Jue Hu, Xiaopeng Fan<br>
+              <em>IEEE Transactions on Circuits and Systems for Video Technology (<strong>TCSVT</strong>), 2025</em><br>
+              <a href="https://doi.org/10.1109/TCSVT.2025.3546767">IEEE Xplore</a> | <a href="https://github.com/JLUrob/PolarBEVU">Code</a>
+              <p align="justify" style="font-size:13px">PolarBEVU projects surround-view camera features into a polar bird’s-eye view and adjusts how object centers are estimated to account for distortion in polar coordinates.</p>
+            </td>
+          </tr>
+
+          <tr id="relai2p">
+            <td width="25%" valign="middle">
+              
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1109/ICASSP49660.2025.10887630"><papertitle>RelaI2P: Relational Learning for Image-to-Point Cloud Registration</papertitle></a><br>
+              Minghui Hou, Gang Wang, Zhiyang Wang, <strong>Baorui Ma</strong><br>
+              <em>IEEE International Conference on Acoustics, Speech and Signal Processing (<strong>ICASSP</strong>), 2025</em><br>
+              <a href="https://doi.org/10.1109/ICASSP49660.2025.10887630">IEEE Xplore</a>
+              <p align="justify" style="font-size:13px">RelaI2P learns relationships between a camera image and a 3D point cloud to estimate the transformation that aligns them.</p>
+            </td>
+          </tr>
+
+          <tr id="blcc">
+            <td width="25%" valign="middle">
+              
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://link.springer.com/chapter/10.1007/978-981-96-2054-8_11"><papertitle>BLCC: A Benchmark for Multi-LiDAR and Multi-camera Calibration</papertitle></a><br>
+              Minghui Hou, Gang Wang#, Zhiyang Wang, Tongzhou Zhang, <strong>Baorui Ma</strong><br>
+              <em>International Conference on Multimedia Modeling (<strong>MMM</strong>), 2025</em><br>
+              <a href="https://link.springer.com/chapter/10.1007/978-981-96-2054-8_11">Paper</a>
+              <p align="justify" style="font-size:13px">BLCC provides camera images and LiDAR scans for testing sensor calibration. The same angular and distance errors measure calibration quality across camera pairs, LiDAR pairs and mixed pairs.</p>
+            </td>
+          </tr>
+
+          <tr id="silhouette">
+            <td width="25%" valign="middle">
+              <a href="https://doi.org/10.1145/3664647.3681668"><img class="paper-thumbnail" src="image/silhouette.jpg" width="600" height="249" alt="3D shapes reconstructed from silhouette images" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://doi.org/10.1145/3664647.3681668"><papertitle>Inferring 3D Occupancy Fields through Implicit Reasoning on Silhouette Images</papertitle></a><br>
+              <strong>Baorui Ma</strong>, <a href="https://yushen-liu.github.io/">Yu-Shen Liu#</a>, <a href="https://www.cs.umd.edu/~zwicker/">Matthias Zwicker</a>, <a href="https://h312h.github.io/">Zhizhong Han</a><br>
+              <em>ACM International Conference on Multimedia (<strong>ACM MM</strong>), 2024</em><br>
+              <a href="https://doi.org/10.1145/3664647.3681668">Paper</a> | <a href="https://yushen-liu.github.io/main/pdf/LiuYS_ACMMM2024_Inferring.pdf">PDF</a>
+              <p align="justify" style="font-size:13px">We reconstruct a 3D shape from silhouettes by checking which camera rays must intersect the object and which must pass through empty space.</p>
+            </td>
+          </tr>
+
+          <tr id="apu-ldi">
+            <td width="25%" valign="middle">
+              <a href="https://lisj575.github.io/APU-LDI/"><img class="paper-thumbnail" src="image/apu-ldi.jpg" width="600" height="343" alt="Arbitrary-scale point cloud upsampling results" loading="lazy"></a>
+            </td>
+            <td width="65%" valign="top">
+              <a href="https://lisj575.github.io/APU-LDI/"><papertitle>Learning Continuous Implicit Field with Local Distance Indicator for Arbitrary-Scale Point Cloud Upsampling</papertitle></a><br>
+              <a href="https://lisj575.github.io/">Shujuan Li*</a>, <a href="https://junshengzhou.github.io/">Junsheng Zhou*</a>, <strong>Baorui Ma</strong>, <a href="https://yushen-liu.github.io/">Yu-Shen Liu#</a>, <a href="https://h312h.github.io/">Zhizhong Han</a><br>
+              <em>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2024</em><br>
+              <a href="https://doi.org/10.1609/aaai.v38i4.28102">Paper</a> | <a href="https://lisj575.github.io/APU-LDI/">Project page</a> | <a href="https://github.com/lisj575/APU-LDI">Code</a>
+              <p align="justify" style="font-size:13px">We use distances estimated on local patches to learn a continuous surface for the whole point cloud. Projecting new points onto this surface lets us upsample at different densities with the same model.</p>
             </td>
           </tr>
 
@@ -863,18 +1095,7 @@
   </table>
     
 
-      <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-        <heading>Honors and Awards</heading>
-          <tr>
-            <td>
-              
-              <ul>
-                  <li> Outstanding Graduate of Tsinghua University, Beijing (北京市优秀毕业生), 2023. <br>
-                  <li> Doctoral National Scholarship, Tsinghua University (博士国家奖学金) (2 graduates per year in School of Software), 2022.<br>
-              </ul>
-            </td>
-          </tr>
-      </table>
+
   
       <!-- Academic Services -->
       <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
@@ -898,7 +1119,7 @@
           <font size="2">
           template adapted from <a href="https://jonbarron.info/"><font size="2">this awesome website</font></a>
           <br>
-          Last updated: Oct 2023
+          Last updated: Nov 2026
           <br>
           <a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fmabaorui.github.io&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a>
         </font>
